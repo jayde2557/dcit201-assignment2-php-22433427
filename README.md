@@ -76,7 +76,7 @@ Amount: GHS 200.00 | Method: Cash | Fee: GHS 0.00 | Total: GHS 200.00
 Amount: GHS 200.00 | Method: Bank Transfer (GCB) | Fee: GHS 3.50 | Total: GHS 203.50
 Total fees: GHS 10.50
 Invalid MobileMoney rejected: Phone number must contain exactly 10 digits starting with 0.
-```
+
 
 Question 4 
 
@@ -86,7 +86,6 @@ The interface sets the methods every exporter must provide. The abstract class c
 
 Expecgted Output
 
-```text
 Name,Score
 Ama,82
 Kojo,75
@@ -94,7 +93,7 @@ Abena,91
 Records: 3
 Generated on 2026-12-28
 
-# Student Scores
+Scores
 
 | Name | Score |
 | --- | --- |
@@ -104,7 +103,7 @@ Generated on 2026-12-28
 Records: 3
 Generated on 2026-12-28
 ReportExporter cannot be instantiated: Cannot instantiate abstract class ReportExporter
-```
+
 
 The CSV and Markdown files are also saved in `q4-abstraction/output/`.
 
